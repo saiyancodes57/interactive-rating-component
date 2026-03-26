@@ -1,0 +1,133 @@
+:root {
+  /* Core Neutrals */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Greys */
+  --color-grey-950: #131518;
+  --color-grey-900: #262e38;
+  --color-grey-500: #969fad;
+
+  /* Accent */
+  --color-orange-500: #fc7614;
+
+  /* Gradient Stops */
+  --gradient-1-start: #232a34;
+  --gradient-1-end: #181e27;
+
+  /* Helper for the actual gradient background */
+  --gradient-1: linear-gradient(180deg, var(--gradient-1-start) 0%, var(--gradient-1-end) 100%);
+
+  /* FONT STYLES */
+
+  /* Font Family */
+  --font-main: 'Overpass', sans-serif;
+
+  /* Font Weights */
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Font Sizes */
+  --size-preset-1: 1.75rem; /* 28px */
+  --size-preset-2: 1.5rem; /* 24px */
+  --size-preset-3: 1rem; /* 16px */
+  --size-preset-4: 0.9375rem; /* 15px */
+  --size-preset-5: 0.875rem; /* 14px */
+
+  /* Line Heights */
+  --lh-preset-1: 2.1875rem; /* 35px */
+  --lh-preset-2: 1.875rem; /* 30px */
+  --lh-preset-3: 1.5rem; /* 24px */
+  --lh-preset-4-bold: 1.1875rem; /* 19px */
+  --lh-preset-4-reg: 1.5rem; /* 24px */
+  --lh-preset-5-bold: 1.125rem; /* 18px */
+  --lh-preset-5-semi: 1.5rem; /* 24px */
+  --lh-preset-5-reg: 1.375rem; /* 22px */
+
+  /* Letter Spacing */
+  --ls-preset-1: 0px;
+  --ls-preset-2: 0px;
+  --ls-preset-3: 0.2px;
+  --ls-preset-4-bold: 2px;
+  --ls-preset-4-reg: 0px;
+  --ls-preset-5-bold: 1.87px;
+  --ls-preset-5-semi: 0.17px;
+  --ls-preset-5-reg: 0px;
+}
+
+/* Text Preset Utilities */
+
+.text-preset-1 {
+  font-family: var(--font-main);
+  font-weight: var(--weight-bold);
+  font-size: var(--size-preset-1);
+  line-height: var(--lh-preset-1);
+  letter-spacing: var(--ls-preset-1);
+}
+
+.text-preset-2 {
+  font-family: var(--font-main);
+  font-weight: var(--weight-bold);
+  font-size: var(--size-preset-2);
+  line-height: var(--lh-preset-2);
+  letter-spacing: var(--ls-preset-2);
+}
+
+.text-preset-3 {
+  font-family: var(--font-main);
+  font-weight: var(--weight-bold);
+  font-size: var(--size-preset-3);
+  line-height: var(--lh-preset-3);
+  letter-spacing: var(--ls-preset-3);
+}
+
+.text-preset-4-bold {
+  font-family: var(--font-main);
+  font-weight: var(--weight-bold);
+  font-size: var(--size-preset-4);
+  line-height: var(--lh-preset-4-bold);
+  letter-spacing: var(--ls-preset-4-bold);
+}
+
+.text-preset-4-regular {
+  font-family: var(--font-main);
+  font-weight: var(--weight-regular);
+  font-size: var(--size-preset-4);
+  line-height: var(--lh-preset-4-reg);
+  letter-spacing: var(--ls-preset-4-reg);
+}
+
+.text-preset-5-bold {
+  font-family: var(--font-main);
+  font-weight: var(--weight-bold);
+  font-size: var(--size-preset-5);
+  line-height: var(--lh-preset-5-bold);
+  letter-spacing: var(--ls-preset-5-bold);
+}
+
+.text-preset-5-semibold {
+  font-family: var(--font-main);
+  font-weight: var(--weight-semibold);
+  font-size: var(--size-preset-5);
+  line-height: var(--lh-preset-5-semi);
+  letter-spacing: var(--ls-preset-5-semi);
+}
+
+.text-preset-5-regular {
+  font-family: var(--font-main);
+  font-weight: var(--weight-regular);
+  font-size: var(--size-preset-5);
+  line-height: var(--lh-preset-5-reg);
+  letter-spacing: var(--ls-preset-5-reg);
+
+  /* SPACING */
+  --spacing-0: 0rem; /* 0px */
+  --spacing-100: 0.5rem; /* 8px */
+  --spacing-200: 1rem; /* 16px */
+  --spacing-300: 1.5rem; /* 24px */
+  --spacing-400: 2rem; /* 32px */
+  --spacing-500: 2.5rem; /* 40px */
+  --spacing-1300: 6.5rem; /* 104px */
+  --spacing-1700: 8.5rem; /* 136px */
+}
