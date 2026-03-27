@@ -32,7 +32,7 @@ function handleSubmit() {
               v-model="picked"
               :aria-label="`Rate ${n} out of 5`"
             />
-            <label :for="n" class="text-preset-5-bold">{{ n }}</label>
+            <label :for="n" class="text-radio">{{ n }}</label>
           </div>
         </template>
       </div>

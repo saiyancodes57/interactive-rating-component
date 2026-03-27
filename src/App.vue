@@ -25,7 +25,7 @@ main {
   padding: 1.5rem;
   /* Use a percentage for the base width and max-width for the limit */
   width: 90%;
-  max-width: 20.4375rem;
+  max-width: 25.75rem;
   border-radius: 1.875rem;
 }
 </style>

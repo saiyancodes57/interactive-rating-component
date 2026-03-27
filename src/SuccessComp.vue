@@ -7,7 +7,7 @@ defineProps(['score'])
     <img src="./images/illustration-thank-you.svg" alt="" />
     <span class="text-preset-5-regular selected">You selected {{ score }} out of 5</span>
     <div class="message-container">
-      <h1 class="thanks text-preset-2">Thank you!</h1>
+      <h1 class="thanks text-preset-2" tabindex="3">Thank you!</h1>
       <p class="paragraph text-preset-5-regular">
         We appreciate you taking the time to give a rating. If you ever need more support, don’t
         hesitate to get in touch!
@@ -44,5 +44,6 @@ section {
 
 .paragraph {
   color: var(--color-grey-500);
+  text-wrap-style: stable;
 }
 </style>
